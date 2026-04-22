@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+dist/
+build/
+
+# Environment variables
+.env
+**/.env
+backend/.env
+**/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor/System files
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Data files (Private)
+backend/db.json
+backend/dataset.json
+backend/ml/dataset.json
+
+# Chatbot data (Private knowledge/history)
+backend/chatbot/*.json
+!backend/chatbot/knowledge.json # Keep the base knowledge if you want it on GitHub
+backend/chatbot/unresolved_queries.json
+backend/chatbot/feedback.json
+backend/chatbot/improved_answers.json
+backend/chatbot/blocked_topics.json
+
